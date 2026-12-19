@@ -1,0 +1,3 @@
+# Bean Ledger website: everything may be indexed.
+User-agent: *
+Allow: /
